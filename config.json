@@ -1,0 +1,20 @@
+{
+  "email": "rahadian.dewandono@srx.id",
+  "backup": {
+    "defaultFolder": "All",
+    "downloadAttachments": true,
+    "maxAttachmentSize": 157286400,
+    "includeFolders": ["Inbox", "Sent Items", "Archive", "Drafts"],
+    "excludeFolders": ["Deleted Items", "Junk Email"]
+  },
+  "compression": {
+    "enabled": true,
+    "format": "7z",
+    "level": 9
+  },
+  "graph": {
+    "scopes": ["Mail.Read", "Mail.ReadWrite"],
+    "batchSize": 100,
+    "maxRetries": 3
+  }
+}

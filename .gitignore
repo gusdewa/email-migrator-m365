@@ -1,0 +1,24 @@
+# Backup data
+data/
+!data/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+*.env
+
+# Archives
+*.7z
+*.zip
+*.tar.gz
+
+# PowerShell temporary files
+*.tmp
+*.temp
+
+# SQLite databases (these are in data/ but explicit exclusion)
+*.db
+*.sqlite
